@@ -47,7 +47,7 @@ I was responsible for designing and implementing the Doctor Module, which includ
 - Doctor registration and login
 - Viewing and editing doctor profiles
 - Managing doctor-patient assignments
-- Database integration using ADO.NET (SQL Server)
+- Database integration using .NET (SQL Server)
 
 This module demonstrates my skills in C# (Windows Forms), database handling, and user interface design.
 
